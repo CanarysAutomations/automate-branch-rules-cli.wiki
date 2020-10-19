@@ -61,7 +61,7 @@
 
 4. Enter the **organization name**, **PAT** and **Execution type** when prompted. If choosing single repository add/remove you will also have to provide **Repository Name**.
 
-    ![run-tool](./readme-files/run-tool.png)
+    ![run-tool](./readme-files/run-tool-python.png)
 
 5. Verify in GitHub whether the rules are added.
 
@@ -81,7 +81,7 @@
 
 4. Enter the **organization name**, **PAT** and **Execution type** when prompted. If choosing single repository add/remove you will also have to provide **Repository Name**.
 
-    ![run-tool](./readme-files/run-tool.png)
+    ![run-tool-docker](./readme-files/run-tool-docker.png)
 
 5. Verify in GitHub whether the rules are added.
 
