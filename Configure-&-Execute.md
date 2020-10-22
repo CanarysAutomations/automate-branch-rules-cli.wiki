@@ -57,7 +57,7 @@
 
 2. Run the following command to run the tool with python.
 
-    ```python github-branch-protector.py```
+    ```python automate-branch-rules.py```
 
 4. Enter the **organization name**, **PAT** and **Execution type** when prompted. If choosing single repository add/remove you will also have to provide **Repository Name**.
 
@@ -73,11 +73,11 @@
 
 2. Run the following command to build the tool with docker.
 
-    ```docker build -t github-branch-protector .```
+    ```docker build -t automate-branch-rules .```
 
 3. Run the following command to start the tool.
 
-    ```docker run -it --name branch-protector github-branch-protector```
+    ```docker run -it --name branch-rules automate-branch-rules```
 
 4. Enter the **organization name**, **PAT** and **Execution type** when prompted. If choosing single repository add/remove you will also have to provide **Repository Name**.
 
@@ -91,8 +91,8 @@
 
 2. Execute the following command to remove the container.
 
-   ```docker container rm branch-protector```
+   ```docker container rm branch-rules```
 
 3. Execute the following command to remove the image.
 
-   ```docker rmi github-branch-protector```
+   ```docker rmi automate-branch-rules```
