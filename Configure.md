@@ -49,4 +49,4 @@
 
 10. Save and close **config.py**.
 
-11. You can run the tool as [**Docker Container**](./Run-as-Container) or cli using [**Python**](./Run-using-Python).
+11. You can run the tool as [**Docker Container**](./Run-as-Docker-Container) or cli using [**Python**](./Run-using-Python).
