@@ -6,6 +6,8 @@
 
 2. [Clone](https://github.com/CanarysAutomations/automate-branch-rules.git) the repository to your machine.
 
+   ```git clone https://github.com/CanarysAutomations/automate-branch-rules.git```
+
 3. Open **config.py** in any text editor.
 
 4. Replace **master** with the branch name required. Verify whether the branch exists in the repositories.
