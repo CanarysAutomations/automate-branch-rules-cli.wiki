@@ -1,5 +1,3 @@
-## How to configure
-
 1. Verify if all [prerequisites](./Prerequisites) are met before starting to configure.
 
 2. If need to set branch protection rules for teams or users, verify the roles and access of corresponding teams in the repositories.
