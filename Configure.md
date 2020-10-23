@@ -4,7 +4,7 @@
 
    *Note: If proper role not set the tool just skips the branch rule and add other branch rules specified.*
 
-2. Clone this repository to your machine.
+2. [Clone](https://github.com/CanarysAutomations/automate-branch-rules.git) the repository to your machine.
 
 3. Open **config.py** in any text editor.
 
