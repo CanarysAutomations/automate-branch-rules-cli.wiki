@@ -24,4 +24,4 @@ You can run the tool as **Docker Container** or cli using **Python**. Refer to t
 
 **Note** :warning: Run the above commands as a root user **(linux)** or as an administrator mode in command prompt **(windows).**
 
-**Once the prerequisites are met you are ready to start [configuring the tool](./Configure)**
+Once the prerequisites are met you are ready to start [configuring the tool](./Configure).
