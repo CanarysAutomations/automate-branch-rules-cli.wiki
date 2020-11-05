@@ -12,7 +12,7 @@
 
 4. Open **config.py** in any text editor.
 
-5. Replace **master** with the branch name required. Verify whether the branch exists in the repositories.
+5. Provide the branch names you need inside the parenthesis as shown below. Verify whether the branch exists in the repositories.
 
    ![branch-name](./readme-files/branch-name.png)
 
