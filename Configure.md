@@ -14,7 +14,7 @@
 
 5. Provide the branch names you need inside the parenthesis as shown below. Verify whether the branch exists in the repositories.
 
-   ![branch-name](./readme-files/branch-name.png)
+   ![branches](./readme-files/branch-name.png)
    
    *Note: Add a comma at the end if giving single branch name.<br>
     eg: `branch_name = ("main",)`*
