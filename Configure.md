@@ -15,6 +15,9 @@
 5. Provide the branch names you need inside the parenthesis as shown below. Verify whether the branch exists in the repositories.
 
    ![branch-name](./readme-files/branch-name.png)
+   
+   *Note: Add a comma at the end if giving single branch name.
+    eg: branch_name = ("main",)*
 
 6. Skip the remaining part of this section if you are only planning to **Remove** the branch protection rule.
 
