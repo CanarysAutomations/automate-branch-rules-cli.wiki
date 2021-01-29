@@ -4,7 +4,7 @@
 
 2. If need to set branch protection rules for teams or users, verify the roles and access of corresponding teams in the repositories.
 
-   *Note:* If proper role not set the tool just skips the branch rule and add other branch rules specified.
+   **Note:** If proper role not set the tool just skips the branch rule and add other branch rules specified.
 
 3. [Clone](https://github.com/CanarysAutomations/automate-branch-rules.git) the repository to your machine.
 
