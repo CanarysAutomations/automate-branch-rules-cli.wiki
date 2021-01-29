@@ -16,8 +16,8 @@
 
    ![branches](./readme-files/branch-name.png)
    
-   *Note: Add a comma at the end if giving single branch name.<br>
-    eg: `branches = ("main",)`*
+   **Note:** Add a comma at the end if giving single branch name.<br>
+    eg: `branches = ("main",)`
 
 6. Skip the remaining part of this section if you are only planning to **Remove** the branch protection rule.
 
