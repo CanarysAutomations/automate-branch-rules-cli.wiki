@@ -23,7 +23,7 @@
 
 7. Provide value for **add_codeowners_file** as **True** if you need to add or update **CODEOWNERS** file which is required for branch rule **Require review from Code Owners** else keep it as **False**
 
-   *Note: Also configure the **CODEOWNERS** file in the tools' root folder for this to be done. To learn how the configure **CODEOWNERS** [click here](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/about-code-owners)*
+   **Note:** Also configure the **CODEOWNERS** file in the tools' root folder for this to be done. To learn how the configure **CODEOWNERS** [click here](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/about-code-owners)
 
    ![add-code-owners](./readme-files/add-code-owners.png)
 
